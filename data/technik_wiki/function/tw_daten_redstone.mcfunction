@@ -15,6 +15,7 @@ data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"200
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"2006",Technik:"Zufallsgenerator",Wiki:"Zufallsgenerator_(Redstone)",Teleport:"-132 27 419 0 0",Welt:"redstone_welt"}
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"2007",Technik:"Kombinationsschloss",Wiki:"Kombinationsschloss_(Redstone)",Teleport:"-196 27 419 0 0",Welt:"redstone_welt"}
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"2008",Technik:"Kabellose Signalübertragung",Wiki:"Kabellose_Signalübertragung_(Redstone)",Teleport:"-260 27 419 0 0",Welt:"redstone_welt"}
+data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"2009",Technik:"Impulsverzögerer",Wiki:"Impulsverzögerer_(Redstone)",Teleport:"-68 27 483 0 0",Welt:"redstone_welt"}
 
 
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"3000",Technik:"Schaltnetze",Wiki:"Schaltnetze",Teleport:"0 49 0 0 0",Welt:"redstone_welt"}
@@ -31,6 +32,7 @@ data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"301
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"3011",Technik:"Schleifen-Konstrukt",Wiki:"Schleifen-Konstrukt_(Befehle)",Teleport:"-356 27 579 0 0",Welt:"redstone_welt"}
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"3012",Technik:"Nur-Lese-Speicher",Wiki:"Nur-Lese-Speicher_(Redstone)",Teleport:"-389 27 580 0 0",Welt:"redstone_welt"}
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"3013",Technik:"Direktzugriffsspeicher",Wiki:"Direktzugriffsspeicher_(Redstone)",Teleport:"-516 27 579 0 0",Welt:"redstone_welt"}
+data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"3014",Technik:"Künstliches Neuron",Wiki:"Künstliches_Neuron_(Befehle)",Teleport:"-324 27 611 0 0",Welt:"redstone_welt"}
 
 
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"4000",Technik:"Schaltwerke",Wiki:"Schaltwerke",Teleport:"0 49 0 0 0",Welt:"redstone_welt"}
@@ -88,12 +90,12 @@ data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"600
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"6006",Technik:"Benutzerschnittstelle",Wiki:"Benutzerschnittstelle_(Befehle)",Teleport:"-484 27 -36 90 0",Welt:"redstone_welt"}
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"6007",Technik:"Benutzeroberfläche",Wiki:"Benutzeroberfläche_(Befehle)",Teleport:"-484 27 -68 90 0",Welt:"redstone_welt"}
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"6008",Technik:"Lichtanlage",Wiki:"Lichtanlage_(Redstone)",Teleport:"-420 27 -100 90 0",Welt:"redstone_welt"}
-data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"6009",Technik:"Leuchtfeueranlage",Wiki:"Leuchtfeueranlage_(Redstone)",Teleport:"-420 27 -164 90 0",Welt:"redstone_welt"}
+data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"6009",Technik:"Leuchtfeueranlage",Wiki:"Leuchtfeueranlage_(Redstone)",Teleport:"-420 27 -580 90 0",Welt:"redstone_welt"}
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"6010",Technik:"Musikanlage",Wiki:"Musikanlage_(Redstone)",Teleport:"-421 27 -197 90 0",Welt:"redstone_welt"}
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"6011",Technik:"Musikgenerator",Wiki:"Musikgenerator_(Redstone)",Teleport:"-420 27 -324 90 0",Welt:"redstone_welt"}
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"6012",Technik:"Musik-Walzenspieler",Wiki:"Musik-Walzenspieler_(Redstone)",Teleport:"-420 27 -388 90 0",Welt:"redstone_welt"}
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"6013",Technik:"Tür- und Toranlage",Wiki:"Tür-_und_Toranlage_(Redstone)",Teleport:"-421 27 -453 90 0",Welt:"redstone_welt"}
-data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"6014",Technik:"Schleusentür",Wiki:"Schleusentür_(Redstone)",Teleport:"-420 27 -580 90 0",Welt:"redstone_welt"}
+data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"6014",Technik:"Schleusentür",Wiki:"Schleusentür_(Redstone)",Teleport:"-484 27 -420 90 0",Welt:"redstone_welt"}
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"6015",Technik:"Schießanlage",Wiki:"Schießanlage_(Redstone)",Teleport:"-580 27 252 90 0",Welt:"redstone_welt"}
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"6016",Technik:"TNT-Kanone",Wiki:"TNT-Kanone_(Redstone)",Teleport:"-581 27 187 90 0",Welt:"redstone_welt"}
 data modify storage technik_wiki:tw_daten TW_Techniken append value {Nummer:"6017",Technik:"Ambossspender",Wiki:"Ambossspender_(Redstone)",Teleport:"-580 27 60 90 0",Welt:"redstone_welt"}

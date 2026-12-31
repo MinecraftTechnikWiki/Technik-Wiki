@@ -2,7 +2,7 @@
 scoreboard players set #TW_Daten TW 1
 
 # Welt-Version
-scoreboard players set #TW_Version TW 21
+scoreboard players set #TW_Version TW 264
 
 # Welten: 1 Redstone, 2 Schiene, 3 Mechanik
 scoreboard players set #TW_Welt TW 0
